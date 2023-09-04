@@ -1,0 +1,32 @@
+{
+  "name": "defi-flash-arbitrage",
+  "version": "1.0.0",
+  "description": "Ethereum flash loan arbitrage bot — Balancer V2 flash loans, Uniswap/Sushiswap execution, Solidity contract with Hardhat test suite",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "find-pairs": "node complete-optimized-rate-limited-pair-finder.js",
+    "test": "cd hardhat && npx hardhat test",
+    "deploy": "cd hardhat && npx hardhat run scripts/deploy.js --network hardhat",
+    "fork-test": "cd hardhat && npx hardhat run ../scripts/FLTEST.js --network hardhat"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "@uniswap/v2-core": "^1.0.1",
+    "@uniswap/v2-periphery": "^1.1.0-beta.0",
+    "big.js": "^6.2.1",
+    "bottleneck": "^2.19.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.11",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "chai": "^5.1.1",
+    "hardhat": "^2.22.10"
+  },
+  "license": "MIT"
+}

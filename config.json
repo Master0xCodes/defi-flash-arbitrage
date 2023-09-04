@@ -1,0 +1,16 @@
+{
+  "uniswap": {
+    "v2": {
+      "routerAddress": "0x86dcd3293C53Cf8EFd7303B57beb2a3F671dDE98",
+      "factoryAddress": "0xc9f18c25Cfca2975d6eD18Fc63962EBd1083e978"
+    }
+  },
+  "sushiswap": {
+    "routerAddress": "0xeaBcE3E74EF41FB40024a21Cc2ee2F5dDc615791",
+    "factoryAddress": "0x734583f62Bb6ACe3c9bA9bd5A53143CA2Ce8C55A"
+  },
+  "arbForAddress": "0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9",
+  "arbAgainstAddress": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238",
+  "arbitrageContractAddress": "0x468A785aa0f4f23aaB8fC76a4ece08Be6a9e8eDF",
+  "network": "sepolia"
+}

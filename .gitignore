@@ -1,0 +1,25 @@
+# Environment
+.env
+*.env
+.env.*
+
+# Dependencies
+node_modules/
+hardhat/node_modules/
+
+# Hardhat build artifacts
+hardhat/artifacts/
+hardhat/cache/
+hardhat/typechain/
+hardhat/typechain-types/
+
+# Logs
+*.log
+logs/
+
+# Archive
+archive/
+
+# OS
+.DS_Store
+Thumbs.db
